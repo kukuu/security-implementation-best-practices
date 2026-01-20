@@ -1,5 +1,13 @@
 # Security implementation - Best Practices
 
+**Optimisation Techniques**
+
+- Multi-factor authentication
+
+- Hardware security modules
+
+- Zero-trust architecture
+
 **Authentication Flow**
 
 ```
