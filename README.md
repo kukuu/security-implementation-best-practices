@@ -10,7 +10,7 @@
 
 **Authentication Flow**
 
-```
+``` 
 1. Frontend: Login form submission
 2. Backend: Validate credentials → Generate JWT
 3. Frontend: Store token in localStorage (with encryption)
