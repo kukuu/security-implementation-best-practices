@@ -38,7 +38,7 @@ public class SecurityConfig {
 
 
 ```
-// Backend SecurityConfig.js
+// Backend SecurityConfig.tsx
 ```
 **Frontend Security**
 ```
